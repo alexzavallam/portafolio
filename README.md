@@ -1,4 +1,4 @@
-# Alex Zavalla — Creative Portfolio
+# Alexis Zavalla — Creative Portfolio
 
 Personal portfolio and practice space for my work across photography, filmmaking, web development, and technology.
 
