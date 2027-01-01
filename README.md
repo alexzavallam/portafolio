@@ -19,7 +19,7 @@ This is a learning and portfolio repository, not a representation that every inc
 
 ## Maintainer
 
-**Alex Zavalla** — creative technologist, photographer, filmmaker and developer.
+**Alexis Zavalla** — creative technologist, photographer, filmmaker and developer.
 
 - GitHub: [@alexzavallam](https://github.com/alexzavallam)
 
