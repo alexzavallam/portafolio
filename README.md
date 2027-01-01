@@ -1,14 +1,19 @@
 # Alexis Zavalla — Creative Portfolio
 
-Personal portfolio and practice space for my work across photography, filmmaking, web development, and technology.
+Personal portfolio and practice space for my work across photography, filmmaking, web development, cybersecurity and applied technology.
 
 ## About
 
-I am building a multidisciplinary practice that brings visual storytelling and technology together. This repository contains the website and its presentation layer; individual projects and experiments are documented in their respective repositories.
+I am building a multidisciplinary practice that brings visual storytelling and technology together. My work and experiments are organized across four connected areas:
+
+- **Creative & Visual** — photography, filmmaking, visual communication and storytelling.
+- **Software & Development** — web interfaces, applications and programming practice.
+- **Cybersecurity & Research** — ethical security learning, technical exploration and documented research.
+- **Applied Technology** — practical digital tools and projects connecting technology with real-world needs.
 
 ## Project status
 
-This repository is a portfolio website project. The content and visual presentation are being refined. Please treat descriptions of work as portfolio context, not as claims of client engagements or production deployments unless a project explicitly documents that status.
+This repository is a portfolio website and practice project. The content and visual presentation are being refined. Descriptions of work should not be interpreted as claims of client engagements, certifications or production deployments unless a project explicitly documents that status.
 
 ## Run locally
 
